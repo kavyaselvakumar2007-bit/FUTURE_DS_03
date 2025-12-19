@@ -51,7 +51,7 @@ This project helped me gain hands-on experience in data cleaning, basic data ana
 
     AUTHOR:
     
-    **Name:** Kavya Dharshini S
+    Name:Kavya Dharshini S
     B.Tech Artificial Intelligence and Data Science
-    **Internship:** Future Interns – Data Science & Analytics  
-    **Task:** Task 3 – College Event Feedback Analysis ✅
+    Internship: Future Interns – Data Science & Analytics  
+    Task 3 – College Event Feedback Analysis ✅
