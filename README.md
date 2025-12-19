@@ -49,8 +49,9 @@ I calculated an overall rating for each student and categorized the feedback int
 This project helped me gain hands-on experience in data cleaning, basic data analysis, and visualization using Python. It also helped me understand how feedback data can be converted into meaningful insights.
 
 
-AUTHOR:
-**Name:** Kavya Dharshini S
-B.Tech Artificial Intelligence and Data Science
-**Internship:** Future Interns – Data Science & Analytics  
-**Task:** Task 3 – College Event Feedback Analysis ✅
+    AUTHOR:
+    
+    **Name:** Kavya Dharshini S
+    B.Tech Artificial Intelligence and Data Science
+    **Internship:** Future Interns – Data Science & Analytics  
+    **Task:** Task 3 – College Event Feedback Analysis ✅
