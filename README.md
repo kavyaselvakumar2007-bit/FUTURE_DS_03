@@ -7,7 +7,7 @@ In this project, I analyzed student feedback collected after a college event to 
 
 ## 🛠 Tools I Used
 
-    - Python 🐍  
+    - Python   
     - Google Colab  
     - Pandas  
     - Matplotlib  
